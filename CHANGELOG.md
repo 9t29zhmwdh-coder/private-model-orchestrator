@@ -5,6 +5,18 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [1.0.15] - 2026-12-05
+
+### Changed
+
+Dependency and CI updates merged since v1.0.14, each with green checks:
+
+- chore(ci): bump the actions group across 1 directory with 5 updates (#63)
+- security(deps): gemeldete Crates gezielt anheben (cargo audit) (#68)
+- ci(dependabot): monatlich und gruppiert (#67)
+
+---
+
 ## [1.0.14] - 2026-10-12
 
 ### Changed
