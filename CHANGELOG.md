@@ -5,6 +5,17 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [1.0.16] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v1.0.15, each with green checks:
+
+- chore(deps): bump the cargo group across 1 directory with 3 updates (#69)
+- chore(ci): bump the actions group with 4 updates (#71)
+
+---
+
 ## [1.0.15] - 2026-12-05
 
 ### Changed
