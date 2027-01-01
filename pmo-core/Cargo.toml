@@ -18,7 +18,7 @@ serde_json  = { workspace = true }
 thiserror   = { workspace = true }
 uuid        = { workspace = true }
 chrono      = { workspace = true }
-uniffi      = { version = "0.32", features = ["cli"], optional = true }
+uniffi      = { version = "0.33", features = ["cli"], optional = true }
 rusqlite    = { workspace = true, optional = true }
 notify      = { workspace = true, optional = true }
 
