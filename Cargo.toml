@@ -17,5 +17,5 @@ uuid        = { version = "1", features = ["v4", "serde"] }
 chrono      = { version = "0.4", features = ["serde"] }
 tokio       = { version = "1", features = ["rt-multi-thread", "macros"] }
 rusqlite    = { version = "0.43", features = ["bundled"] }
-notify      = "8"
+notify      = "9"
 clap        = { version = "4", features = ["derive"] }
